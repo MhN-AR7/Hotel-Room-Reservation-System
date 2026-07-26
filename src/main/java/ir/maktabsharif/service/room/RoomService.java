@@ -1,4 +1,7 @@
 package ir.maktabsharif.service.room;
 
-public interface RoomService {
+import ir.maktabsharif.model.Room;
+import ir.maktabsharif.service.GenericService;
+
+public interface RoomService extends GenericService <Room, Long> {
 }

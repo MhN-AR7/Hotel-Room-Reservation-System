@@ -1,7 +1,7 @@
 package ir.maktabsharif.exception;
 
-public class RoomNotFoundException extends RuntimeException {
-  public RoomNotFoundException(String message) {
-    super(message);
-  }
+public class RoomNotFoundException extends Exception {
+    public RoomNotFoundException(String message) {
+        super(message);
+    }
 }
